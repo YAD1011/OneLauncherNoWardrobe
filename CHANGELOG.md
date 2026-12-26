@@ -1,3 +1,9 @@
+## 2.16.2 (2026-12-26)
+
+### Fixes
+
+- Bundle mod downloads look up their versions in one request instead of one per file by [Wyvest](https://github.com/Wyvest)
+
 ## 2.16.1 (2026-12-24)
 
 ### Fixes
